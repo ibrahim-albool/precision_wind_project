@@ -72,7 +72,7 @@ If you use this repository, please cite our paper:
 @inproceedings{albool2025adaptive,
   author = {Ibrahim Albool, Andrew Willis, Artur Wolek, and Dipankar Maity},
   title = {A Reinforcement Learning Framework to Adaptively Schedule Controllers for UAVs Operating under Harsh Environmental Conditions},
-  booktitle = {ICUAS 2025},
+  booktitle = {International Conference on Unmanned Aircraft Systems (ICUAS) 2025 (Under Review)},
   year = {2025},
   url = {https://github.com/ibrahim-albool/precision_wind_project}
 }
