@@ -70,18 +70,29 @@ If you use this repository, please cite our paper:
 ### **BibTeX Citation**
 ```bibtex
 @inproceedings{albool2025adaptive,
-  author = {Ibrahim Albool, Andrew Willis, Artur Wolek, and Dipankar Maity},
-  title = {A Reinforcement Learning Framework to Adaptively Schedule Controllers for UAVs Operating under Harsh Environmental Conditions},
-  booktitle = {International Conference on Unmanned Aircraft Systems (ICUAS) 2025 (Under Review)},
-  year = {2025},
-  url = {https://github.com/ibrahim-albool/precision_wind_project}
+  author    = {Albool, Ibrahim and Willis, Andrew and Wolek, Artur and Maity, Dipankar},
+  title     = {A Reinforcement Learning Framework to Adaptively Schedule Controllers for {UAVs} Operating Under Harsh Environmental Conditions},
+  booktitle = {2025 International Conference on Unmanned Aircraft Systems (ICUAS)},
+  pages     = {1124--1131},
+  year      = {2025},
+  doi       = {10.1109/ICUAS65942.2025.11007841}
 }
 ```
 
 ### **Plain Text Citation**
 I. Albool, A. Willis, A. Wolek, and D. Maity,  
-"A Reinforcement Learning Framework to Adaptively Schedule Controllers for UAVs Operating under Harsh Environmental Conditions,"  
-*International Conference on Unmanned Aircraft Systems (ICUAS)*, 2025.
+"A Reinforcement Learning Framework to Adaptively Schedule Controllers for UAVs Operating Under Harsh Environmental Conditions,"  
+*2025 International Conference on Unmanned Aircraft Systems (ICUAS)*, pp. 1124-1131, 2025.  
+[DOI](https://doi.org/10.1109/ICUAS65942.2025.11007841) | [Free PDF](https://escholarship.org/uc/item/834748zd)
+
+---
+
+## 🙏 **Acknowledgments**
+The PPO training code in `algos/`, `nn/` and `main.py` is adapted from the Oregon State University Dynamic Robotics Laboratory repository [RSS-2020-learning-memory-based-control](https://github.com/osudrl/RSS-2020-learning-memory-based-control). It accompanies this paper:
+
+J. Siekmann, S. Valluri, J. Dao, L. Bermillo, H. Duan, A. Fern, and J. Hurst,  
+"[Learning Memory-Based Control for Human-Scale Bipedal Locomotion](https://arxiv.org/abs/2006.02402),"  
+*Robotics: Science and Systems (RSS)*, 2020.
 
 ---
 
